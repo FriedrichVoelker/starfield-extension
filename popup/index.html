@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1>Starfield</h1>
+    <div class="row">
+        <span>Enabled</span>
+        <!--
+        Source - https://stackoverflow.com/a/79274945
+        Posted by Naeem Akhtar
+        Retrieved 2026-05-05, License - CC BY-SA 4.0
+        -->
+        <label class="toggle">
+            <input type="checkbox" id="toggle"/>
+            <span class="slider"></span>
+        </label>
+    </div>
+
+    <div class="section-label">Color</div>
+    <div class="color-picker">
+        <div class="channel-row">
+            <span class="channel-label" style="color:#f77">R</span>
+            <input type="range" class="channel-slider" id="red" style="background-color: rgba(255, 119, 119, 0.712);" min="0" max="255" value="255">
+            <span class="channel-value" id="red-val">255</span>
+        </div>
+        <div class="channel-row">
+            <span class="channel-label" style="color:#7f7">G</span>
+            <input type="range" class="channel-slider" id="green" style="background-color: rgba(119, 255, 119, 0.712);" min="0" max="255" value="255">
+            <span class="channel-value" id="green-val">255</span>
+        </div>
+        <div class="channel-row">
+            <span class="channel-label" style="color:#88f">B</span>
+            <input type="range" class="channel-slider" id="blue" style="background-color: rgba(119, 119, 255, 0.712);" min="0" max="255" value="255">
+            <span class="channel-value" id="blue-val">255</span>
+        </div>
+        <div class="color-preview" id="color-preview"></div>
+    </div>
+
+    <div class="row">
+        <span>Z-Index</span>
+        <input type="number" id="zindex" value="1000" min="0">
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
